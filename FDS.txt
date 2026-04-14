@@ -1,0 +1,32 @@
+Git and GitHub workflow
+=================================
+
+Git Initialize
+----------------------
+
+-> Check the Git version (git --version)			
+-> In case there is no Git exist then -> download
+
+
+step-1 :  Local Repo
+
+-> Create new  repo folder
+-> mkdir fdsgit
+-> cd fdsgit
+-> git init     # initialize
+
+Repo Create in GitHub/Remote are
+----------------------------------------
+
+-> Open the Git Hub account 
+-> click Repository with new folder
+-> Repo complete with https Link.
+
+
+Connect git and GitHub
+----------------------------
+
+-> check The Git version
+-> check or add authentications:
+	-> username	: git config --global user.name "your name"
+	-> email	: git config --global user.Email "your email"
